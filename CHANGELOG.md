@@ -5,6 +5,14 @@
 格式基于 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，
 并遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)（语义化版本）。
 
+## [0.8.1] - 2026-12-22
+
+### 安全
+
+- 将 Next.js 升级至 16.4.6、sharp 升级至 0.35.6，修复涉及 Server Actions 和图片优化的安全问题。
+- 将 MCP SDK 升级至 1.32.3、Zod 升级至 4.6.7，并更新 Hono、cross-spawn 等间接依赖。
+- 将 Vite 升级至 8.3.8、Vitest 升级至 5.0.5、jsdom 升级至 30.1.3、PostCSS 升级至 8.5.35，更新锁文件中的 undici、parse5、source-map-js 和 postcss-selector-parser。
+
 ## [0.8.0] - 2026-09-22
 
 ### 变更
